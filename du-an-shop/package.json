@@ -1,0 +1,7 @@
+﻿{
+  "name": "du-an-shop",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
