@@ -14,3 +14,4 @@ function authenticateUser(username, password) {
 }
 
 module.exports = { authenticateUser, validateEmail };
+// Cap nhat chu thich bo sung
